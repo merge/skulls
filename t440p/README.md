@@ -110,12 +110,14 @@ or ethernet to `sudo apt-get install flashrom`
 | --------------- | --------------- | --------------- |
 | 1 | CS | 24 |
 | 2 | MISO | 21 |
-| 3 | *not used* | *not used* |
+| 3 | /WP (write protect; pull high) | 3.3V |
 | 4 | GND | 25 |
 | 5 | MOSI | 19 |
 | 6 | CLK | 23 |
-| 7 | *not used* | *not used* |
+| 7 | /HOLD (hold; pull high) | 3.3V |
 | 8 | 3.3V |  |
+
+Pins 3 (/WP) and 7 (/HOLD) must not be left floating. If your clip or adapter does not already pull them high, connect them to the same 3.3V supply as pin 8.
 
 
 Connect corresponding RPI Pins, according to the images above.
