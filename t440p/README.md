@@ -8,10 +8,7 @@
 Get it from our [release page](https://github.com/merge/skulls/releases)
 * __coreboot__: We take coreboot's master branch at the time we build a release image.
 * __microcode update__: revision `0x28` from 2019-11-12
-* __SeaBIOS__: version [1.16.3](https://seabios.org/Releases) from 2023-11-07
-
-Note: This release includes a non-free binary blob `mrc.bin` that is used
-for dram initialisation.
+* __SeaBIOS__: version [1.17.0](https://seabios.org/Releases) from 2025-06-10
 
 ## table of contents
 * [TL;DR](#tldr)
@@ -52,7 +49,7 @@ Make sure you have the latest skulls package release by running
 [these](https://geizhals.eu/jumper-cable-female-female-20cm-a1471094.html)
 to connect the clip to a hardware flasher (if not included with the clip)
 * a hardware flasher
-[supported by flashrom](https://www.flashrom.org/Flashrom/0.9.9/Supported_Hardware#USB_Devices), see below for the examples we support
+[supported by flashrom](https://www.flashrom.org/supported_hw/supported_prog/index.html), see below for the examples we support
 
 #### open up the T440P
 Follow any disassembly tutorial you can find online. You need to almost
@@ -135,7 +132,7 @@ but it's available [elsewhere](https://geizhals.eu/?fs=ch341a) too.
 This means you need a different computer running a Linux based system here.
 Also, we don't use the included 3,3V power output (provides too little power),
 but a separate power supply. If you don't have any, consider getting a AMS1117
-based supply for a second USB port (like [this](https://de.aliexpress.com/item/1PCS-AMS1117-3-3V-Mini-USB-5V-3-3V-DC-Perfect-Power-Supply-Module/32785334595.html) or [this](https://www.ebay.com/sch/i.html?_nkw=ams1117+usb)).
+based supply for a second USB port (like [this](https://de.aliexpress.com/w/wholesale-ams1117-3v3-usb.html) or [this](https://www.ebay.com/sch/i.html?_nkw=ams1117+usb)).
 
 * Leave the P/S Jumper connected (programmer mode, 1a86:5512 USB device)
 * Connect 3,3V from your external supply to the Pomona clip's (or hook) VCC
@@ -237,7 +234,7 @@ On the T440P, there are 2 physical "BIOS" chips. The 4MB
 one holds the actual bios we can generate using coreboot, and the 8MB
 one holds the rest that you can [modify yourself once](#first-time-installation),
 if you like, but strictly speaking, you
-[don't need to touch it at all](https://www.coreboot.org/Board:lenovo/x230#Building_Firmware).
+don't need to touch it at all.
 What's this "rest"?
 Mainly a tiny binary used by the Ethernet card and the Intel Management Engine.
 Read the [coreboot documentation](https://doc.coreboot.org/mainboard/lenovo/t440p.html)
