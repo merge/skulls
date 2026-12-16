@@ -1,3 +1,11 @@
+skulls 1.1.4 - released 2026-12-15
+----------------------------------
+* based on coreboot commit aeaf118229
+* T440p SD Cardreader fixed
+* T440p built with native ram init
+* build and doc fixes
+* document and support serprog programmers
+
 skulls 1.1.3 - released 2025-08-26
 ----------------------------------
 * based on coreboot commit 4931b978d9
